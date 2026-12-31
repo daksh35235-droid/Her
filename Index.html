@@ -1,0 +1,1223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Babygirl ♡</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Dancing+Script:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+ --cream:#fffaf0;
+ --yellow:#f5df9b;
+ --gold:#c8a75c;
+ --brown:#514536;
+ --white:#fffefa;
+ --light:#f8f0dc;
+}
+
+* {margin:0;padding:0;box-sizing:border-box}
+
+html {scroll-behavior:smooth}
+
+body {
+ background:var(--cream);
+ color:var(--brown);
+ font-family:Poppins,sans-serif;
+ overflow-x:hidden;
+}
+
+section {padding:90px 8%;position:relative}
+
+h1,h2,h3 {font-family:'Playfair Display',serif}
+
+.script {
+ font-family:'Dancing Script',cursive;
+ color:var(--gold);
+}
+
+.small {
+ text-transform:uppercase;
+ letter-spacing:4px;
+ font-size:10px;
+ color:var(--gold);
+ margin-bottom:18px;
+}
+
+.heading {
+ font-size:clamp(35px,6vw,65px);
+ text-align:center;
+ margin-bottom:18px;
+}
+
+.subtitle {
+ text-align:center;
+ font-size:13px;
+ opacity:.7;
+ margin-bottom:45px;
+}
+
+.button {
+ border:0;
+ padding:15px 30px;
+ border-radius:40px;
+ background:var(--gold);
+ color:white;
+ font-family:inherit;
+ cursor:pointer;
+ transition:.3s;
+}
+
+.button:hover {
+ transform:translateY(-5px);
+ box-shadow:0 10px 25px #c8a75c55;
+}
+
+/* INTRO */
+
+#intro {
+ min-height:100vh;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ text-align:center;
+ background:linear-gradient(#fffaf0aa,#fffaf0bb),url("images/cover.jpg") center/cover;
+}
+
+#intro h1 {font-size:clamp(45px,9vw,100px);line-height:1.25}
+#intro p {margin:22px 0;letter-spacing:2px;font-size:12px}
+
+.floating {
+ position:absolute;
+ animation:float 4s infinite ease-in-out;
+ pointer-events:none;
+}
+
+/* CHAPTER */
+
+#chapter {background:var(--white);text-align:center}
+
+.number {
+ font-size:110px;
+ color:#eadbb8;
+ font-family:'Playfair Display',serif;
+}
+
+.chapter-text {
+ max-width:650px;
+ margin:auto;
+ line-height:2.2;
+ font-size:14px;
+}
+
+/* HER */
+
+#her {background:var(--light)}
+
+.collage {
+ max-width:950px;
+ margin:auto;
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:20px;
+ align-items:center;
+}
+
+.collage img {
+ width:100%;
+ height:320px;
+ object-fit:cover;
+ border-radius:5px;
+ box-shadow:0 10px 25px #69563822;
+ transition:.5s;
+}
+
+.collage img:hover {transform:scale(1.04) rotate(-2deg)}
+
+.collage .tall {height:410px;transform:translateY(25px)}
+
+.caption {
+ text-align:center;
+ margin-top:65px;
+ font-size:34px;
+}
+
+/* GALLERY */
+
+#gallery {background:var(--cream)}
+
+.gallery {
+ columns:3 220px;
+ column-gap:18px;
+ max-width:1100px;
+ margin:auto;
+}
+
+.gallery-item {
+ break-inside:avoid;
+ margin-bottom:22px;
+ cursor:pointer;
+}
+
+.gallery img {
+ width:100%;
+ border-radius:7px;
+ transition:.4s;
+ display:block;
+}
+
+.gallery img:hover {transform:scale(.97)}
+
+.gallery-item p {
+ font-family:'Dancing Script',cursive;
+ text-align:center;
+ font-size:22px;
+ padding:10px;
+}
+
+/* PHOTO LIGHTBOX */
+
+.lightbox {
+ display:none;
+ position:fixed;
+ inset:0;
+ background:#211d17eF;
+ z-index:100;
+ align-items:center;
+ justify-content:center;
+ padding:20px;
+}
+
+.lightbox img {
+ max-width:95%;
+ max-height:85vh;
+ object-fit:contain;
+ border:8px solid white;
+ border-radius:5px;
+}
+
+.lightbox.show {display:flex}
+
+.close {
+ position:absolute;
+ top:20px;
+ right:25px;
+ color:white;
+ font-size:35px;
+ cursor:pointer;
+}
+
+/* MEMORIES */
+
+#memories {background:#fff7e6}
+
+.memory-grid {
+ display:grid;
+ grid-template-columns:repeat(2,1fr);
+ gap:35px;
+ max-width:850px;
+ margin:auto;
+}
+
+.memory {
+ background:white;
+ padding:13px 13px 25px;
+ box-shadow:0 8px 25px #0000000b;
+ transform:rotate(-2deg);
+ transition:.4s;
+}
+
+.memory:nth-child(even) {transform:rotate(2deg)}
+.memory:hover {transform:rotate(0) translateY(-8px)}
+
+.memory img {
+ width:100%;
+ height:260px;
+ object-fit:cover;
+}
+
+.memory p {
+ font-family:'Dancing Script',cursive;
+ text-align:center;
+ font-size:23px;
+ padding-top:15px;
+}
+
+/* REASONS */
+
+#reasons {background:var(--white);text-align:center}
+
+.reason-grid {
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:20px;
+ max-width:950px;
+ margin:auto;
+}
+
+.reason {
+ padding:35px 20px;
+ border:1px solid #eadbb8;
+ border-radius:12px;
+ background:#fffdf7;
+ transition:.4s;
+}
+
+.reason:hover {background:#f7edcf;transform:translateY(-8px)}
+.reason span {font-size:30px}
+.reason h3 {margin:15px 0;font-size:20px}
+.reason p {font-size:12px;line-height:1.8}
+
+/* TIMELINE */
+
+#timeline {background:var(--light)}
+
+.timeline {
+ max-width:650px;
+ margin:auto;
+ border-left:2px solid var(--gold);
+ padding-left:35px;
+}
+
+.event {position:relative;padding:15px 0 40px}
+
+.event:before {
+ content:'♡';
+ position:absolute;
+ left:-48px;
+ background:var(--light);
+ padding:5px;
+ color:var(--gold);
+}
+
+.event h3 {font-size:23px;margin-bottom:8px}
+.event p {font-size:13px;line-height:1.8}
+
+/* POEM */
+
+#poem {background:var(--cream);text-align:center}
+
+.poem-paper {
+ max-width:780px;
+ margin:35px auto 0;
+ padding:clamp(25px,5vw,55px);
+ background:#fffdf7;
+ border:1px solid #eadbb8;
+ box-shadow:0 14px 35px #69563812;
+ position:relative;
+}
+
+.poem-paper:before,
+.poem-paper:after {
+ content:'✧';
+ position:absolute;
+ color:var(--gold);
+ font-size:22px;
+ opacity:.75;
+}
+
+.poem-paper:before {top:18px;left:20px}
+.poem-paper:after {bottom:18px;right:20px}
+
+.poem-stanza {
+ font-family:'Playfair Display',serif;
+ font-size:clamp(14px,2vw,16px);
+ line-height:2.05;
+ margin:0 auto 25px;
+}
+
+.poem-stanza:last-of-type {margin-bottom:0}
+
+.poem-ending {
+ font-family:'Dancing Script',cursive;
+ font-size:clamp(29px,5vw,42px);
+ color:var(--gold);
+ line-height:1.5;
+ margin-top:35px;
+}
+
+.poem-heart {
+ color:var(--gold);
+ font-size:22px;
+ margin-top:25px;
+}
+
+/* LETTER */
+
+#letter {background:var(--white);text-align:center}
+
+.envelope {
+ width:180px;
+ height:125px;
+ background:#e9d39a;
+ margin:50px auto;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ font-size:45px;
+ border-radius:5px;
+ cursor:pointer;
+ box-shadow:0 10px 25px #00000018;
+ transition:.4s;
+}
+
+.envelope:hover {transform:translateY(-10px) rotate(3deg)}
+
+.letter-content {
+ display:none;
+ max-width:680px;
+ margin:auto;
+ padding:40px;
+ background:var(--cream);
+ border:1px solid #eadbb8;
+ line-height:2.3;
+ font-size:14px;
+ animation:appear 1s ease;
+ text-align:left;
+}
+
+.letter-content.show {display:block}
+
+/* FOREVER CALENDAR */
+
+#forever {
+ background:var(--light);
+ text-align:center;
+}
+
+.years {
+ display:grid;
+ grid-template-columns:repeat(2,1fr);
+ gap:20px;
+ max-width:800px;
+ margin:45px auto;
+}
+
+.year {
+ background:#fffdf7;
+ border:1px solid #eadbb8;
+ padding:35px 15px;
+ border-radius:12px;
+ transition:.4s;
+}
+
+.year:hover {transform:translateY(-7px);background:white}
+
+.year h3 {
+ font-size:38px;
+ color:var(--gold);
+ margin-bottom:10px;
+}
+
+.year p {font-size:12px;line-height:1.8}
+
+.forever-text {
+ font-family:'Dancing Script',cursive;
+ font-size:32px;
+ margin-top:35px;
+}
+
+/* FUTURE */
+
+#future {background:var(--white);text-align:center}
+
+.future-text {
+ max-width:650px;
+ margin:auto;
+ line-height:2.4;
+ font-size:14px;
+}
+
+/* SECRET */
+
+#secret {background:var(--cream);text-align:center}
+
+.secret-box {
+ max-width:550px;
+ padding:35px;
+ background:#fffdf7;
+ border:1px solid #eadbb8;
+ margin:35px auto;
+ border-radius:10px;
+}
+
+.secret-message {
+ display:none;
+ font-family:'Dancing Script',cursive;
+ font-size:32px;
+ margin-top:25px;
+ animation:appear 1s ease;
+}
+
+.secret-message.show {display:block}
+
+/* FINAL */
+
+#final {
+ min-height:90vh;
+ background:linear-gradient(#fffaf0aa,#fffaf0dd),url("images/final.jpg") center/cover;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ text-align:center;
+}
+
+#final h1 {font-size:clamp(50px,9vw,95px)}
+
+footer {
+ text-align:center;
+ padding:25px;
+ font-family:'Dancing Script',cursive;
+ font-size:24px;
+}
+
+/* ANIMATIONS */
+
+@keyframes float {
+ 0%,100% {transform:translateY(0) rotate(0)}
+ 50% {transform:translateY(-20px) rotate(10deg)}
+}
+
+@keyframes appear {
+ from {opacity:0;transform:translateY(25px)}
+ to {opacity:1;transform:translateY(0)}
+}
+
+.reveal {
+ opacity:0;
+ transform:translateY(35px);
+ transition:1s;
+}
+
+.reveal.active {opacity:1;transform:translateY(0)}
+
+@media(max-width:650px) {
+ section {padding:75px 6%}
+ .collage {grid-template-columns:repeat(2,1fr);gap:12px}
+ .collage img {height:230px}
+ .collage .tall {height:280px}
+ .memory-grid,.reason-grid {grid-template-columns:1fr}
+ .gallery {columns:2 130px}
+ .years {grid-template-columns:1fr 1fr}
+ .number {font-size:75px}
+ .letter-content {padding:25px}
+}
+</style>
+</head>
+
+<body>
+
+<!-- OPENING -->
+
+<section id="intro">
+
+<div class="floating" style="top:15%;left:12%">✧</div>
+<div class="floating" style="top:70%;right:12%">♡</div>
+<div class="floating" style="bottom:15%;left:25%">✦</div>
+
+<div>
+<p>A LITTLE SOMETHING FOR SOMEONE SPECIAL</p>
+
+<h1>
+For You,<br>
+<span class="script">My Babygirlll ♡</span>
+</h1>
+
+<p>31 DECEMBER · 2026</p>
+
+<button class="button" onclick="start()">Open your surprise ♡</button>
+</div>
+
+</section>
+
+<!-- CHAPTER -->
+
+<section id="chapter">
+<div class="reveal">
+
+<p class="small">A NEW BEGINNING</p>
+
+<div class="number">2027</div>
+
+<h2 class="heading">
+Another year,<br>
+<span class="script">another chapter together.</span>
+</h2>
+
+<p class="chapter-text">
+365 new days. Countless possibilities.
+New memories waiting to happen.
+
+And one person I want beside me
+through all of it.
+
+You, meri ladooo. ♡
+</p>
+
+</div>
+</section>
+
+<!-- HER -->
+
+<section id="her">
+<div class="reveal">
+
+<p class="small" style="text-align:center">A PAGE DEDICATED TO YOU</p>
+
+<h2 class="heading">
+My favourite <span class="script">girl.</span>
+</h2>
+
+<div class="collage">
+<img src="images/her-01.jpg">
+<img class="tall" src="images/her-02.jpg">
+<img src="images/her-03.jpg">
+</div>
+
+<p class="caption script">
+How did I get so lucky? ♡
+</p>
+
+</div>
+</section>
+
+<!-- GALLERY -->
+
+<section id="gallery">
+<div class="reveal">
+
+<h2 class="heading">
+Our little <span class="script">world.</span>
+</h2>
+
+<p class="subtitle">Little pieces of my favourite story.</p>
+
+<div class="gallery">
+
+<div class="gallery-item">
+<img src="images/us-01.jpg">
+<p>My favourite frame ♡</p>
+</div>
+
+<div class="gallery-item">
+<img src="images/us-02.jpg">
+<p>Us being us.</p>
+</div>
+
+<div class="gallery-item">
+<img src="images/us-03.jpg">
+<p>My favourite people? Us.</p>
+</div>
+
+<div class="gallery-item">
+<img src="images/us-04.jpg">
+<p>One for the archives.</p>
+</div>
+
+<div class="gallery-item">
+<img src="images/us-05.jpg">
+<p>Would choose this again.</p>
+</div>
+
+<div class="gallery-item">
+<img src="images/us-06.jpg">
+<p>Forever my favourite.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- LIGHTBOX -->
+
+<div class="lightbox" id="lightbox" onclick="closePhoto()">
+<span class="close">&times;</span>
+<img id="lightboxImage" src="">
+</div>
+
+<!-- MEMORIES -->
+
+<section id="memories">
+<div class="reveal">
+
+<h2 class="heading">
+Little moments,<br>
+<span class="script">big feelings.</span>
+</h2>
+
+<p class="subtitle">A scrapbook of our little universe.</p>
+
+<div class="memory-grid">
+
+<div class="memory">
+<img src="images/memory-01.jpg">
+<p>The beginning of us.</p>
+</div>
+
+<div class="memory">
+<img src="images/memory-02.jpg">
+<p>My favourite chaos.</p>
+</div>
+
+<div class="memory">
+<img src="images/memory-03.jpg">
+<p>Another memory to keep.</p>
+</div>
+
+<div class="memory">
+<img src="images/memory-04.jpg">
+<p>And many more ahead.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- REASONS -->
+
+<section id="reasons">
+<div class="reveal">
+
+<h2 class="heading">
+Reasons I adore <span class="script">you.</span>
+</h2>
+
+<p class="subtitle">A few things you should never forget.</p>
+
+<div class="reason-grid">
+
+<div class="reason">
+<span>♡</span>
+<h3>Your laugh</h3>
+<p>My favourite sound in the middle of an ordinary day.</p>
+</div>
+
+<div class="reason">
+<span>✧</span>
+<h3>Your voice</h3>
+<p>One of those little things that can make everything better.</p>
+</div>
+
+<div class="reason">
+<span>🌷</span>
+<h3>Your heart</h3>
+<p>There's something beautiful about the person you are.</p>
+</div>
+
+<div class="reason">
+<span>☁</span>
+<h3>Your existence</h3>
+<p>The world is more interesting with you in it.</p>
+</div>
+
+<div class="reason">
+<span>♡</span>
+<h3>Our chaos</h3>
+<p>All our random conversations and silly moments.</p>
+</div>
+
+<div class="reason">
+<span>✨</span>
+<h3>Just you</h3>
+<p>No explanation needed. You're my favourite.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- TIMELINE -->
+
+<section id="timeline">
+<div class="reveal">
+
+<h2 class="heading">
+Our little <span class="script">timeline.</span>
+</h2>
+
+<p class="subtitle">A story with my favourite plot twist.</p>
+
+<div class="timeline">
+
+<div class="event">
+<h3>July 2025</h3>
+<p>That first little interaction. Who knew it would become us?</p>
+</div>
+
+<div class="event">
+<h3>September 2025</h3>
+<p>A chapter that taught us so much about each other.</p>
+</div>
+
+<div class="event">
+<h3>The 7th ♡</h3>
+<p>That conversation. Those words. Our little confession.</p>
+</div>
+
+<div class="event">
+<h3>2026</h3>
+<p>A year of learning, laughing, growing and choosing each other.</p>
+</div>
+
+<div class="event">
+<h3>2027</h3>
+<p>Our next chapter. And hopefully countless more.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- POEM -->
+
+<section id="poem">
+<div class="reveal">
+
+<p class="small">A LITTLE PIECE OF MY HEART</p>
+
+<h2 class="heading">
+A Year of Us, and <span class="script">a Thousand More to Come ♡</span>
+</h2>
+
+<p class="subtitle">Some feelings deserve their own little pages.</p>
+
+<div class="poem-paper">
+
+<p class="poem-stanza">
+It started on a January night,<br>
+The seventh, when everything felt right.<br>
+Just two hearts talking, unaware,<br>
+Of all the memories they'd soon share.
+</p>
+
+<p class="poem-stanza">
+Who knew a simple night could be,<br>
+The start of something meant to be?<br>
+From little talks to endless skies,<br>
+You became my favourite surprise.
+</p>
+
+<p class="poem-stanza">
+And then came months of laughter and fun,<br>
+Of countless memories, one by one.<br>
+September arrived with skies of grey,<br>
+When things felt like they might drift away.
+</p>
+
+<p class="poem-stanza">
+The roads got rough, the nights got long,<br>
+And sometimes it felt like everything was wrong.<br>
+But somehow, through the storm and rain,<br>
+We chose each other once again.
+</p>
+
+<p class="poem-stanza">
+Not just to stay, but understand,<br>
+To hold on tighter, hand in hand.<br>
+We learned that love isn't always bright,<br>
+Sometimes it's choosing each other through the night.
+</p>
+
+<p class="poem-stanza">
+We grew through things we couldn't explain,<br>
+Found little sunshine after the rain.<br>
+A little wiser, a little more strong,<br>
+Learning where we both belong.
+</p>
+
+<p class="poem-stanza">
+And then came October, oh, what a month,<br>
+One of the best, with memories in bunches.<br>
+The smiles, the talks, the moments we made,<br>
+The kind of memories that never fade.
+</p>
+
+<p class="poem-stanza">
+And now December is waving goodbye,<br>
+As another year passes us by.<br>
+A brand-new chapter, a brand-new view,<br>
+But every new beginning feels better with you.
+</p>
+
+<p class="poem-stanza">
+Here's to 2027, to dreams yet unseen,<br>
+To all the little moments in between.<br>
+To more silly fights and laughter at night,<br>
+To making the wrong days somehow feel right.
+</p>
+
+<p class="poem-stanza">
+And just one week from this New Year's day,<br>
+The seventh of January will find its way.<br>
+The date that started this beautiful ride,<br>
+Will come around with another year by our side.
+</p>
+
+<p class="poem-stanza">
+But this time, we'll know a little more,<br>
+Of what we're made of, what we're fighting for.<br>
+Not just another year passing through,<br>
+But another year of choosing you.
+</p>
+
+<p class="poem-stanza">
+And if there's one thing I wish you knew,<br>
+It's how the world looks different because of you.<br>
+How even ordinary days feel rare,<br>
+Simply because you're somewhere there.
+</p>
+
+<p class="poem-stanza">
+I could write a thousand lines tonight,<br>
+Fill endless pages with words just right.<br>
+But there's so much inside that I wish I could say,<br>
+So many feelings that words get in the way.
+</p>
+
+<p class="poem-stanza">
+There are things I feel that I cannot explain,<br>
+Things that stay in my heart, beyond words and refrain.<br>
+I could search every poem, every star in the sky,<br>
+And still fall short when I try to describe why.
+</p>
+
+<p class="poem-stanza">
+Because how do I explain what you mean to me?<br>
+When even forever feels too small to be<br>
+A word that could hold all the things I see,<br>
+Whenever I look at you, being simply you.
+</p>
+
+<p class="poem-stanza">
+And honestly, if the whole world could see<br>
+Just a little of what your presence means to me,<br>
+They'd understand why I keep finding new ways<br>
+To admire you more with each passing day.
+</p>
+
+<p class="poem-stanza">
+You're beautiful in ways beyond the eye,<br>
+Like the moon that makes the darkest skies shine.<br>
+Your voice, your smile, the little things you do,<br>
+Even your silly side is my favourite view.
+</p>
+
+<p class="poem-stanza">
+I don't know how to put it in a perfect phrase,<br>
+But you make ordinary life feel like brighter days.<br>
+And if I had to choose, through every year anew,<br>
+I'd still want a thousand Januaries with you.
+</p>
+
+<p class="poem-stanza">
+So here's to the year we've left behind,<br>
+To every memory, every moment, every kind.<br>
+And here's to the year that's waiting in view,<br>
+Happy New Year, my favourite person, my you. ♡
+</p>
+
+<h2 class="poem-ending">
+I'd still want a thousand Januaries with you. ♡
+</h2>
+
+<div class="poem-heart">✧ &nbsp; ♡ &nbsp; ✧</div>
+
+</div>
+</div>
+</section>
+
+<!-- LETTER -->
+
+<section id="letter">
+<div class="reveal">
+
+<p class="small">A LITTLE SECRET</p>
+
+<h2 class="heading">
+Open this, <span class="script">my baby.</span>
+</h2>
+
+<p class="subtitle">A letter written by your Bokshu.</p>
+
+<div class="envelope" onclick="openLetter()">💌</div>
+
+<div class="letter-content" id="letterContent">
+
+<h2 class="script" style="font-size:38px">My Meri Ladoo ♡</h2>
+
+<br>
+
+My baby, my wifey, my babydoll, my babygirlll...
+
+As this year comes to an end, I just want to tell you how grateful I am to have you in my life.
+
+We've had our silly conversations, endless talks, laughter, disagreements, difficult days and beautiful moments that only we could understand.
+
+And through all of it, there's one thing I know:
+
+I want us to keep choosing each other.
+
+I don't just want to grow alongside you. I want us to grow TOGETHER, learn together, achieve things together, experience life together and make our little world even more beautiful together.
+
+And you know what?
+
+I hope we celebrate 2027 together.
+
+Then 2037.
+
+Then 2047.
+
+Then 2057.
+
+And every other year that comes after that.
+
+I hope we get to look back at our old pictures, laugh at our younger selves, remember our silly conversations and realise just how far we've come.
+
+Thank you sooo muchhh for completing me, for being my favourite person, my happiness, my comfort and my forever favourite human.
+
+I hope this new year brings you everything your beautiful heart wishes for.
+
+I hope you achieve everything you've dreamed of, and I hope I get to be there cheering for you every step of the way.
+
+No matter how many new chapters come, I hope they're always OUR chapters.
+
+<br><br>
+
+<h2 class="script" style="font-size:35px">
+I loveee youuu myyy babyyygirlll 💗😋
+</h2>
+
+<br>
+
+Happy New Year, meri ladoooo.
+
+<br><br>
+
+Forever yours,<br>
+<span class="script" style="font-size:32px">
+Your Bokshu. ♡<br>
+Your Husband.
+</span>
+
+</div>
+
+</div>
+</section>
+
+<!-- FOREVER CALENDAR -->
+
+<section id="forever">
+<div class="reveal">
+
+<p class="small">NOT JUST THIS YEAR</p>
+
+<h2 class="heading">
+Our forever <span class="script">calendar.</span>
+</h2>
+
+<p class="subtitle">Different years. Same two idiots.</p>
+
+<div class="years">
+
+<div class="year">
+<h3>2027</h3>
+<p>Another year of us. ♡</p>
+</div>
+
+<div class="year">
+<h3>2037</h3>
+<p>Still making memories.</p>
+</div>
+
+<div class="year">
+<h3>2047</h3>
+<p>Still annoying each other.</p>
+</div>
+
+<div class="year">
+<h3>2057</h3>
+<p>Still choosing each other.</p>
+</div>
+
+</div>
+
+<h2 class="forever-text script">
+And every other year after that... ♡
+</h2>
+
+</div>
+</section>
+
+<!-- FUTURE -->
+
+<section id="future">
+<div class="reveal">
+
+<h2 class="heading">
+Dear 2027,<br>
+<span class="script">be kind to my babygirl.</span>
+</h2>
+
+<div class="future-text">
+
+I hope she achieves everything she dreams of.
+
+I hope she smiles more.
+
+I hope she discovers beautiful things.
+
+I hope we make more memories.
+
+I hope we laugh until our stomachs hurt.
+
+I hope we celebrate each other's achievements.
+
+I hope we learn together, grow together
+and become better together.
+
+And most importantly...
+
+I hope this year gives her everything
+her beautiful heart has been wishing for.
+
+</div>
+</div>
+</section>
+
+<!-- HIDDEN MESSAGE -->
+
+<section id="secret">
+<div class="reveal">
+
+<h2 class="heading">
+Psst... <span class="script">one more thing.</span>
+</h2>
+
+<div class="secret-box">
+
+<p>You've reached a little hidden corner.</p>
+
+<br>
+
+<button class="button" onclick="revealSecret()">
+Tap if you're my babygirl ♡
+</button>
+
+<div class="secret-message" id="secretMessage">
+
+HEY YOUUU!!
+
+YESSS, YOU.
+
+Just a reminder that your Bokshu loves you an unreasonable amount.
+
+Now go smile, meri ladoooo.
+
+MWAHHHH 💗
+
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- FINAL -->
+
+<section id="final">
+<div class="reveal">
+
+<p class="small">ONE LAST THING</p>
+
+<h1 class="script">You. Always.</h1>
+
+<h2 style="font-size:25px;margin:20px">
+In every chapter.
+</h2>
+
+<p style="font-size:13px;letter-spacing:2px">
+HAPPY NEW YEAR 2027 ♡
+</p>
+
+<br>
+
+<button class="button" onclick="finalSurprise()">
+One last surprise ✨
+</button>
+
+</div>
+</section>
+
+<footer>
+Made with a little too much love ♡
+<br>
+<span style="font-size:16px">Your Bokshu · 2026</span>
+</footer>
+
+<script>
+
+// START
+
+function start() {
+ document.getElementById("chapter")
+ .scrollIntoView({behavior:"smooth"});
+}
+
+// LETTER
+
+function openLetter() {
+ document.getElementById("letterContent")
+ .classList.toggle("show");
+}
+
+// SECRET
+
+function revealSecret() {
+ document.getElementById("secretMessage")
+ .classList.toggle("show");
+}
+
+// PHOTO LIGHTBOX
+
+document.querySelectorAll(".gallery img")
+.forEach(img => {
+ img.addEventListener("click", function() {
+  document.getElementById("lightboxImage").src=this.src;
+  document.getElementById("lightbox").classList.add("show");
+ });
+});
+
+function closePhoto() {
+ document.getElementById("lightbox").classList.remove("show");
+}
+
+// SCROLL REVEALS
+
+const observer = new IntersectionObserver(entries => {
+ entries.forEach(entry => {
+  if(entry.isIntersecting) {
+   entry.target.classList.add("active");
+  }
+ });
+},{threshold:.15});
+
+document.querySelectorAll(".reveal")
+.forEach(el => observer.observe(el));
+
+// FINAL SURPRISE
+
+function finalSurprise() {
+ alert(
+  "HEY MERI LADOO!! ♡\n\n"+
+  "2027, 2037, 2047...\n"+
+  "I want all those years with you.\n\n"+
+  "Thank you for being my favourite human.\n\n"+
+  "I LOVEEEE YOUUU SOOOOO MUCHHHH MY BABYGIRLLLL 💗😋\n\n"+
+  "— Your Bokshu"
+ );
+}
+
+</script>
+
+</body>
+</html>
